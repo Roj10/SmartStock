@@ -29,7 +29,7 @@ Relatório técnico apresentado à unidade curricular **Projeto Aplicado III** d
 | **Sistema no ar** | <http://34.199.252.233> (AWS EC2 – AWS Academy) |
 | **Código-fonte** | <https://github.com/Roj10/SmartStock> |
 | **Documentação da API** | `/swagger-ui.html` no sistema e `docs/openapi` no repositório |
-| **Vídeo de demonstração** | (inserir o link do vídeo) |
+| **Vídeo de demonstração** | <https://youtu.be/0fWhasr165o> (YouTube) |
 
 ## Resumo {.unnumbered}
 
@@ -45,7 +45,7 @@ Relatório e vídeo – Entrega Final do Projeto Aplicado III. O quadro indica o
 
 | Critério de avaliação | Onde está neste relatório | Situação |
 |------------------------------|-------------------------------------------------------|---------------|
-| 1 – Vídeo de demonstração | Link na tabela de identificação (folha de rosto) | (inserir link) |
+| 1 – Vídeo de demonstração | <https://youtu.be/0fWhasr165o> – também na tabela de identificação (folha de rosto) | Atende |
 | 2 – Descrição do problema | 1.1 Contextualização e 1.2 Problema | Atende |
 | 2 – Proposta de solução (com prints das telas) | 2.2 Proposta de solução (Figuras 1 a 4) e capítulo 8, com todas as telas | Atende |
 | 2 – Descritivo comercial (objetivo e desafio solucionado) | 2.8 Descritivo comercial: produto, objetivo, desafio solucionado, benefícios, diferenciais, planos e comparação | Atende |
