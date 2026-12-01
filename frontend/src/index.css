@@ -1075,10 +1075,17 @@ h1, h2, h3 {
   gap: 8px;
 }
 
+/* min-width: 0 deixa o campo encolher; sem isso, o texto longo da peça alarga o pop-up para fora da tela */
+.dynamic-row > * {
+  min-width: 0;
+}
+
 .dynamic-row select,
 .dynamic-row input[type='text'],
 .dynamic-row input:not([type]) {
   flex: 1;
+  width: 100%;
+  text-overflow: ellipsis;
   border: 1px solid var(--border);
   border-radius: 6px;
   padding: 7px 9px;
@@ -1445,6 +1452,46 @@ h1, h2, h3 {
   padding: 7px 9px;
   font-size: 13px;
   font-family: inherit;
+}
+
+/* Celular: a peça ocupa a linha inteira e o preço/quantidade e o "×" descem para a linha de baixo */
+@media (max-width: 560px) {
+  .modal-overlay {
+    padding: 12px;
+  }
+
+  .modal-header,
+  .modal-body {
+    padding: 14px 16px;
+  }
+
+  .dynamic-field {
+    padding: 10px;
+  }
+
+  .dynamic-row {
+    flex-wrap: wrap;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--border);
+  }
+
+  .dynamic-row select {
+    flex: 1 1 100%;
+  }
+
+  .dynamic-row .dynamic-preco,
+  .dynamic-row .dynamic-qty {
+    flex: 1 1 auto;
+    width: auto;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+  }
+
+  .form-actions .btn {
+    flex: 1 1 auto;
+  }
 }
 
 /* ---------- Responsive ---------- */
